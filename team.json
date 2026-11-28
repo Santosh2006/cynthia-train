@@ -1,0 +1,56 @@
+[
+  {
+    "species": "weavile",
+    "moves": [
+      "ice-punch",
+      "headbutt",
+      "secret-power",
+      "aerial-ace"
+    ]
+  },
+  {
+    "species": "starmie",
+    "moves": [
+      "surf",
+      "thunderbolt",
+      "ice-beam",
+      "psychic"
+    ]
+  },
+  {
+    "species": "torterra",
+    "moves": [
+      "wood-hammer",
+      "earthquake",
+      "strength",
+      "stone-edge"
+    ]
+  },
+  {
+    "species": "gyarados",
+    "moves": [
+      "waterfall",
+      "ice-fang",
+      "hydro-pump",
+      "bite"
+    ]
+  },
+  {
+    "species": "marill",
+    "moves": [
+      "hydro-pump",
+      "double-edge",
+      "ice-beam",
+      "surf"
+    ]
+  },
+  {
+    "species": "pichu",
+    "moves": [
+      "volt-tackle",
+      "iron-tail",
+      "headbutt",
+      "signal-beam"
+    ]
+  }
+]
