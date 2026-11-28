@@ -1,4 +1,4 @@
-# Cynthia's Gauntlet: team and policy submission
+# Cynthia's Gauntlet: team submission
 
 ## Team
 | Slot | Pokémon | Moves |
